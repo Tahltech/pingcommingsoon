@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+--Blue: hsl(223, 87%, 63%);
+--PaleBlue: hsl(223, 100%, 88%);
+--LightRed: hsl(354, 100%, 66%);
+--white: hsl(0, 0%, 100%);
+
+
+--Gray: hsl(0, 0%, 59%);
+--VeryDarkBlue: hsl(209, 33%, 12%);
+
+--Fontsize: 20px;
+--mediumfweight:600;
+ --normalfweight:300;
+ --highfweight: 700;
+}
+@font-face {
+    font-family: 'Franklin';
+    src: url(./fonts/LibreFranklin-VariableFont_wght.ttf);
+}
+body {
+    font-family: "Franklin", sans-serif;
+    font-size: var(--Fontsize);
+    background-color: var(--white);
+    padding: 2rem;
+    width: 100%;
+    height: 100vh;
+}
+.logo{
+    padding: 2rem;
+
+}
+h1 > span {
+    color: var(--Gray);
+    font-weight: var(--normalfweight);
+}
+.content > h1 {
+    font-weight: var(--highfweight);
+    margin-bottom: 1.7rem;
+}
+.content > p {
+    font-weight: var(--normalfweight);
+    margin-bottom: 2rem;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--VeryDarkBlue);
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.background > img{
+    width: 25rem;
+    margin-top: 1rem;
+    margin-bottom: 5rem;
+
+}
+.logos {
+     margin-bottom: 2rem;
+}
+.logos > img {
+    width: 2rem;
+    height: 2rem;
+    margin: 0 0.5rem;
+    margin-top: 2rem;
+   
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+.input-container > input{
+    margin-bottom: 10px;
+    padding: 0.7rem;
+    border: 1px solid var(--PaleBlue);
+    border-radius: 25px;
+    color: var(--PaleBlue);
+    width: 20rem;
+}
+button {
+    padding: 0.7rem;
+    border: none;
+    border-radius: 25px;
+    background-color: var(--Blue);
+    color: var(--white);
+    font-weight: var(--mediumfweight);
+    margin-bottom: 4rem;
+}
+.copyright {
+    color: var(--Gray);
+    font-weight: var(--normalfweight);
+    text-align: center;
+    padding: 0.1rem;
+
+}
+.hidden {
+    display: none;
+
+}
+
+.input-container > input.invalid {
+    border: 2px solid var(--LightRed);
+}
+
+.error {
+    color: var(--LightRed); 
+    font-size: calc(var(--Fontsize) - 7px);
+    margin-bottom: 0.5rem;
+   
+}
+
+@media screen and (min-width: 1000px){
+    .background > img {
+        width: 35rem;
+        margin-bottom: 2rem;
+    }
+    form {
+        display: flex;
+        flex-direction: row;
+    }
+    .input-container > input {
+        margin-right: 1rem;
+        padding: 0.1rem;
+        height: 2.5rem;
+        width: 20rem;
+    }
+    button {
+        height: 2.5rem;
+        margin-left: 0.5rem;
+        width: 8rem;
+    }
+    .logos > img {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+}
